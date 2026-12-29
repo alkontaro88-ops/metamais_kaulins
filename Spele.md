@@ -58,7 +58,7 @@ Katrā gājienā spēlētājs met seššķautņu metamo kauliņu (`1–6`):
 
 ---
 
-## 4. Testpiemēru kopa
+## 4. Testpiemēru kopa 
 
 | ID | Testa nosaukums | Ievaddati / Darbība | Sagaidāmais rezultāts |
 | :--- | :--- | :--- | :--- |
